@@ -1,6 +1,6 @@
 {
-  "code_sha": "8dcb0121bd4dc05a87d148bbb157ab541f853f91",
-  "collected_at_utc": "2026-12-08T15:44:54.347607+00:00",
+  "code_sha": "e959c9c4bf03bf966bb85a9a91a18f87661399a3",
+  "collected_at_utc": "2026-12-09T18:10:12.788064+00:00",
   "experiment": "FWD1_FORWARD_VALIDATION",
   "forward_boundary_exclusive": "2026-09-09",
   "forward_candidate_count": 0,
@@ -14,7 +14,7 @@
     "data_gate_pass": true,
     "forward_boundary_exclusive": "2026-09-09",
     "forward_start": "2026-09-10",
-    "market_data_asof": "2026-12-07",
+    "market_data_asof": "2026-12-08",
     "minimum_calendar_months": 12,
     "minimum_closed_x3_portfolio_trades": 50,
     "minimum_market_data_asof": "2026-09-10",
@@ -31,11 +31,11 @@
     "C": false,
     "EXH2": false
   },
-  "market_data_asof": "2026-12-07",
+  "market_data_asof": "2026-12-08",
   "methodology": "docs/methodology/forward-validation-v1.md",
   "methodology_frozen_before_forward_collection": true,
   "research_universe": "CURRENT_COMPLIANT_UNIVERSE_FROZEN_AT_2026_08_28",
-  "run_id": "48097274675",
+  "run_id": "48370446622",
   "source_data_ready_for_forward_inference": true,
   "variants": [
     {
@@ -52,7 +52,7 @@
       "gross_cagr": null,
       "gross_max_drawdown": 0.0,
       "gross_total_return": 0.0,
-      "last_date": "2026-12-07",
+      "last_date": "2026-12-08",
       "portfolio_entry_count": 0,
       "variant": "X1"
     },
@@ -70,7 +70,7 @@
       "gross_cagr": null,
       "gross_max_drawdown": 0.0,
       "gross_total_return": 0.0,
-      "last_date": "2026-12-07",
+      "last_date": "2026-12-08",
       "portfolio_entry_count": 0,
       "variant": "X3"
     }

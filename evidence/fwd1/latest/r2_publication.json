@@ -1,9 +1,9 @@
 {
-  "immutable_prefix": "research/ussy-canslim-research/fwd1/runs/49018972924",
-  "manifest_key": "research/ussy-canslim-research/fwd1/runs/49018972924/manifest.json",
-  "manifest_sha256": "aeb79d0cb0e962d406492812a99a5ebb87fde6a440d11c1940e7edb188b16634",
+  "immutable_prefix": "research/ussy-canslim-research/fwd1/runs/49684811135",
+  "manifest_key": "research/ussy-canslim-research/fwd1/runs/49684811135/manifest.json",
+  "manifest_sha256": "a695712f1e55388032c1bab6937cf7e74c4a71a5e94c27c759f9529127521174",
   "published_file_count": 10,
-  "run_id": "49018972924",
+  "run_id": "49684811135",
   "status": "PUBLISHED",
-  "updated_at_utc": "2026-12-12T19:55:45.924696+00:00"
+  "updated_at_utc": "2026-12-16T00:36:32.623260+00:00"
 }

@@ -12,7 +12,7 @@
     "adj_close",
     "volume"
   ],
-  "created_at": "2026-12-16T14:51:11.543985+00:00",
+  "created_at": "2026-12-17T10:31:32.797258+00:00",
   "currency": "USD",
   "discarded_incomplete_source_rows": 0,
   "dtypes": {
@@ -29,7 +29,7 @@
   "fetch_parameters": {
     "actions": false,
     "auto_adjust": false,
-    "end": "2026-12-16",
+    "end": "2026-12-17",
     "interval": "1d",
     "prepost": false,
     "progress": false,
@@ -39,20 +39,20 @@
     "timeout": 30
   },
   "first_date": "1993-01-29",
-  "last_date": "2026-12-15",
-  "parquet_key": "benchmarks/SPY/runs/bee65b967ed94903b3b98929c8fa9eeb.parquet",
-  "previous_parquet_key": "benchmarks/SPY/runs/d8d3ba5317c14fc5a968ac1d5eb2499a.parquet",
+  "last_date": "2026-12-16",
+  "parquet_key": "benchmarks/SPY/runs/a87b1edaf1f5483780ac0513a7809332.parquet",
+  "previous_parquet_key": "benchmarks/SPY/runs/bee65b967ed94903b3b98929c8fa9eeb.parquet",
   "qc": "passed",
   "role": "market_benchmark_only",
-  "rows": 8528,
-  "run_manifest_key": "benchmarks/SPY/runs/bee65b967ed94903b3b98929c8fa9eeb.json",
+  "rows": 8529,
+  "run_manifest_key": "benchmarks/SPY/runs/a87b1edaf1f5483780ac0513a7809332.json",
   "schema_version": 1,
   "security_id": "benchmark:SPY",
-  "sha256": "11a694e5b92a5fb1bcab739c6bc1167f9b995513526338969823128647cfb56c",
+  "sha256": "41d447b4dc9dfbe33b80fe4d9d149199b64d9e31a03a8406aea50ecb8357bb42",
   "source": "yfinance/Yahoo Finance",
   "ticker": "SPY",
   "versions": {
-    "boto3": "1.45.1",
+    "boto3": "1.45.2",
     "pandas": "2.3.3",
     "pyarrow": "23.0.1",
     "yfinance": "0.2.66"

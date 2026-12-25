@@ -1,6 +1,6 @@
 {
-  "code_sha": "79189108b354eb042534338baa2e8026186edce4",
-  "collected_at_utc": "2026-12-24T11:47:11.456834+00:00",
+  "code_sha": "9aa6bc64110a6c5a85b2ccf55798a62d406f2ad3",
+  "collected_at_utc": "2026-12-25T11:41:27.947360+00:00",
   "experiment": "FWD1_FORWARD_VALIDATION",
   "forward_boundary_exclusive": "2026-09-09",
   "forward_candidate_count": 0,
@@ -35,7 +35,7 @@
   "methodology": "docs/methodology/forward-validation-v1.md",
   "methodology_frozen_before_forward_collection": true,
   "research_universe": "CURRENT_COMPLIANT_UNIVERSE_FROZEN_AT_2026_08_28",
-  "run_id": "51578405599",
+  "run_id": "51779425269",
   "source_data_ready_for_forward_inference": true,
   "variants": [
     {
